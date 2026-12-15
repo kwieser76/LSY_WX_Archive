@@ -3,8 +3,10 @@
 Every METAR, SPECI and TAF, including TAF amendments (AMD), corrections (COR) and delayed reports (RTD),
 of the airports in `airports.json`, captured every 10 minutes by GitHub Actions and kept for 21 days.
 
-- **Airports:** every large airport with scheduled service in Europe, North America and the Middle East,
-  as typed by [OurAirports](https://ourairports.com/data/) (public domain). Built by `build-airports.js`.
+- **Airports:** every large airport with scheduled service and a 4-letter ICAO code, worldwide (1,151 airports
+  since 14 Dec 2026; before that Europe, North America and the Middle East only), as typed by
+  [OurAirports](https://ourairports.com/data/) (public domain). Built by `build-airports.js` with the argument
+  `public`; a few airports of the earlier list were kept by hand.
 - **Sources:** once an hour MET Norway `tafmetar` (`extended=true`), which returns every report of the last
   24 hours. **Data from MET Norway**, licence [CC BY 4.0 / NLOD 2.0](https://api.met.no/doc/License).
   The runs in between read the whole-world cache files of the **NOAA/NWS Aviation Weather Center**
