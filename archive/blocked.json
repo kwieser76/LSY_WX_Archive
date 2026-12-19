@@ -1,0 +1,12 @@
+{
+ "_comment": "Stop note of the WX capture: a host that answered HTTP 403/429 is not asked again until \"until\". Remove an entry (or the file) on the data branch to ask again earlier.",
+ "blocked": [
+  {
+   "host": "aviationweather.gov",
+   "status": 403,
+   "at": "2026-12-16T05:49:29.371Z",
+   "until": "2026-12-17T05:49:29.371Z",
+   "path": "/data/cache/"
+  }
+ ]
+}
