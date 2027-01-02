@@ -1,0 +1,22 @@
+{
+ "checkedAt": "2027-01-02T19:49:24.448Z",
+ "source": "awc",
+ "sourceName": "NOAA/NWS Aviation Weather Center cache files",
+ "lastMetNorway": "2027-01-02T19:09:25.737Z",
+ "lastMetNorwayTry": "2027-01-02T19:09:25.737Z",
+ "lastAwc": "2027-01-02T19:49:24.448Z",
+ "lastModified": null,
+ "downloadBytes": 597625,
+ "airports": 1151,
+ "lines": 1987,
+ "added": 48,
+ "missing": 100,
+ "failedBatches": [],
+ "dropped": [],
+ "undecodable": [],
+ "latest": {
+  "generatedAt": "2027-01-02T19:49:24.799Z",
+  "bytes": 98016,
+  "airports": 1084
+ }
+}
